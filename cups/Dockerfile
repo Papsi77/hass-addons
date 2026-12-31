@@ -10,6 +10,7 @@ SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 RUN apt update \
     && apt install -y --no-install-recommends \
         cups=${CUPS_VERSION} \
+        libcupsimage2t64 \
         sudo \
         locales \
         avahi-daemon \
@@ -33,6 +34,14 @@ RUN apt update \
         bc \
     && apt-get clean -y \
     && rm -rf /var/lib/apt/lists/*
+
+COPY SWIFTINT_PL70e-BT_Linux_driver_file-amd64_v1.0.deb /tmp/pl70e-driver.deb
+
+RUN dpkg -i /tmp/pl70e-driver.deb \
+    && ldconfig \
+    && rm -f /tmp/pl70e-driver.deb \
+    && test -x /usr/lib/cups/filter/ShippingPrinter/Filter/rastertolabel \
+    && test -f /usr/share/cups/model/ShippingPrinter/PL70e-BT.ppd
 
 COPY rootfs /
 
