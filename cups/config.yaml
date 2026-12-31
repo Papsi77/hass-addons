@@ -1,13 +1,12 @@
 ---
-version: 0.1.2
+version: 0.1.3
 slug: cups
 name: CUPS
 description: A CUPS print server with working AirPrint
 url: https://github.com/ishioni/hass-addons/
 arch:
   - amd64
-  - aarch64
-image: ghcr.io/ishioni/hass-addon-cups-{arch}
+image: ghcr.io/papsi77/hass-addon-cups-{arch}
 usb: true
 init: false
 hassio_api: true
