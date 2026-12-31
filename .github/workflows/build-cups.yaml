@@ -40,4 +40,4 @@ jobs:
           file: ./cups/Dockerfile
           platforms: linux/amd64
           push: true
-          tags: ghcr.io/papsi77/hass-addon-cups-amd64:latest
+          tags: ghcr.io/papsi77/hass-addon-cups-pl70e-amd64:latest
