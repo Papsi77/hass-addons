@@ -1,5 +1,5 @@
 ---
-version: 0.1.7
+version: 0.1.8
 slug: cups-pl70e
 name: CUPS PL70e-BT
 description: A CUPS print server with working AirPrint
