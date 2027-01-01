@@ -1,5 +1,5 @@
 ---
-version: 0.1.4
+version: 0.1.5
 slug: cups-pl70e
 name: CUPS PL70e-BT
 description: A CUPS print server with working AirPrint
@@ -8,6 +8,8 @@ arch:
   - amd64
 image: ghcr.io/papsi77/hass-addon-cups-pl70e-{arch}
 usb: true
+map:
+  - type: media
 init: false
 hassio_api: true
 homeassistant_api: true
