@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.1.9
+
+- Make the media folder writable so the DHL watcher can claim and archive PDF labels
+- Fix read-only filesystem errors during automatic label processing
+
+## 0.1.8
+
+- Prevent duplicate DHL print submissions with persistent processing state
+- Claim incoming PDFs before submitting them to CUPS
+- Archive files only after confirmed CUPS job completion
+
+
 ## 0.1.2
 
 - Remove obsolete `config:rw` mapping; the add-on persists data in `/data` and does not need Home Assistant config access
