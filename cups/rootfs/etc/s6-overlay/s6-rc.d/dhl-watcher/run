@@ -88,7 +88,7 @@ while true; do
         bashio::log.error "Could not claim $filename; skipped."
         continue
       fi
-      if ! write_state "CLAIMED|||$filename|$processing"; then
+      if ! write_state "CLAIMED||$filename|$processing"; then
         bashio::log.error "Could not persist claim for $filename. File remains hidden and will not be resubmitted."
         break
       fi
